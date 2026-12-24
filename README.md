@@ -8,7 +8,7 @@ A Chrome extension that answers questions about the page or YouTube video you're
 - **YouTube Q&A.** Ask about a video: answers are based on the captions, no watching required.
 - **Page-aware suggestions.** Starter questions adapt to the kind of page you're on.
 
-All of it runs on Chrome's built-in Gemini Nano. No API keys, no server round-trips, no account.
+Answers come from Chrome's built-in Gemini Nano. No API keys and no account.
 
 ## Who it's for
 
@@ -37,7 +37,7 @@ Then load the extension:
 
 ## Privacy
 
-Your data stays with you. Page text is processed by the AI model built into Chrome. Nothing is sent to a server, nothing is logged. See [PRIVACY.md](PRIVACY.md) for the full posture.
+Your data stays with you. Your question and the page's text are processed by the AI model built into Chrome and are never sent to us. On a YouTube video, the extension asks YouTube for the captions. The extension itself saves nothing. See [PRIVACY.md](PRIVACY.md) for the rest.
 
 ## License
 
