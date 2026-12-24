@@ -37,7 +37,7 @@ Then load the extension:
 
 ## Privacy
 
-Your data stays with you. Your question and the page's text are processed by the AI model built into Chrome and are never sent to us. On a YouTube video, the extension asks YouTube for the captions. It saves nothing. See [PRIVACY.md](PRIVACY.md) for the rest.
+Your data stays with you. Your question and the page's text are processed by the AI model built into Chrome and are never sent to us. On a YouTube video, the extension asks YouTube for the captions. The extension itself saves nothing. See [PRIVACY.md](PRIVACY.md) for the rest.
 
 ## License
 
